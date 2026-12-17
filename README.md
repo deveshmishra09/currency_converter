@@ -1,17 +1,12 @@
-# currency_converterr
+# Currency Converter
 
-A new Flutter project.
+A simple Flutter app that converts amounts from US dollars (USD) to Indian rupees (INR) using a fixed exchange rate. The app currently launches with a Cupertino-style interface; a Material Design implementation is also included.
 
-## Getting Started
+The exchange rate is hard-coded and is not updated from a live currency service.
 
-This project is a starting point for a Flutter application.
+## Run the app
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
